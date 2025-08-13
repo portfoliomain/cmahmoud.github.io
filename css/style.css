@@ -1,0 +1,31 @@
+.menu-items li a .link-name {
+    font-size: 16px;}
+
+    body.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+
+body.dark-mode .profile_container h1{color:black}
+
+body.dark-mode .admin_email{color:black}
+
+.dark-mode {
+    background-color: #000;
+    color: #fff;
+}
+
+
+.darkmode{color:white; text-align:center; margin: auto;
+    display: table;}
+
+    ul.nav.navbar-nav{    margin: auto;
+    float: none;
+    text-align: center;
+    display: table;}
+
+    .navbar-inverse .navbar-nav>li>a{font-size:15px}
+
+
+.exercise-image{height: 350px; border:2px solid red!important}

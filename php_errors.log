@@ -1,0 +1,34 @@
+[01-Apr-2025 19:31:24 UTC] PHP Warning:  Undefined variable $user_role in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 425
+[01-Apr-2025 19:31:24 UTC] PHP Warning:  Undefined variable $training_plans in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 431
+[01-Apr-2025 19:31:24 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 431
+[02-Apr-2025 19:09:13 UTC] PHP Warning:  Undefined variable $training_plan in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 347
+[02-Apr-2025 19:09:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 347
+[02-Apr-2025 19:09:13 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 347
+[03-Apr-2025 01:43:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'messages' in 'SELECT' in /home/u397573888/domains/uneceg.com/public_html/training/show_chat.php:105
+Stack trace:
+#0 /home/u397573888/domains/uneceg.com/public_html/training/show_chat.php(105): mysqli->prepare()
+#1 {main}
+  thrown in /home/u397573888/domains/uneceg.com/public_html/training/show_chat.php on line 105
+[04-Apr-2025 01:44:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 327
+[04-Apr-2025 01:44:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 341
+[04-Apr-2025 01:44:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 355
+[04-Apr-2025 01:44:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 369
+[04-Apr-2025 01:44:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 383
+[04-Apr-2025 02:50:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 327
+[04-Apr-2025 02:50:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 341
+[04-Apr-2025 02:50:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 355
+[04-Apr-2025 02:50:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 369
+[04-Apr-2025 02:50:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 383
+[04-Apr-2025 02:51:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 327
+[04-Apr-2025 02:51:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 341
+[04-Apr-2025 02:51:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 355
+[04-Apr-2025 02:51:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 369
+[04-Apr-2025 02:51:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 383
+[04-Apr-2025 02:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 327
+[04-Apr-2025 02:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 341
+[04-Apr-2025 02:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 355
+[04-Apr-2025 02:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 369
+[04-Apr-2025 02:51:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/u397573888/domains/uneceg.com/public_html/training/training.php on line 383
+[28-Apr-2025 17:12:44 UTC] Plan send request received
+[28-Apr-2025 17:12:44 UTC] Attempting to assign plan 'asdad' to user ID 20
+[28-Apr-2025 17:12:44 UTC] Plan already assigned to this user

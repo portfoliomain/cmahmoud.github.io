@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Image Picker</title>
+  <style>
+    input, button { padding: 10px; font-size: 16px; }
+    #results img {
+      height: 100px;
+      margin: 5px;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+    #results img:hover {
+      border-color: blue;
+    }
+    #selectedContainer img {
+      height: 200px;
+      margin-top: 20px;
+      border: 2px solid green;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Search for Image (Arabic or English)</h2>
+  <input type="text" id="searchInput" placeholder="مثال: دجاج or chicken">
+  <button onclick="searchImages()">Search</button>
+
+  <div id="results"></div>
+
+  <h3>Selected Image:</h3>
+  <div id="selectedContainer"></div>
+
+  <script>
+    function searchImages() {
+      const query = document.getElementById('searchInput').value.trim();
+      const container = document.getElementById('results');
+      container.innerHTML = "Loading...";
+
+      fetch(`proxy.php?q=${encodeURIComponent(query)}`)
+        .then(res => res.json())
+        .then(data => {
+          if (data.error) {
+            container.innerHTML = "Error: " + data.error;
+            return;
+          }
+          container.innerHTML = "";
+          data.results.forEach(src => {
+            const img = document.createElement('img');
+            img.src = src;
+            img.onclick = () => selectImage(src);
+            container.appendChild(img);
+          });
+        })
+        .catch(err => {
+          container.innerHTML = "❌ Failed to load images.";
+          console.error("Fetch error:", err);
+        });
+    }
+
+    function selectImage(src) {
+      const selectedContainer = document.getElementById('selectedContainer');
+      selectedContainer.innerHTML = "";
+      const image = document.createElement('img');
+      image.src = src;
+      selectedContainer.appendChild(image);
+      localStorage.setItem("selectedImage", src);
+    }
+
+    window.onload = function () {
+      const saved = localStorage.getItem("selectedImage");
+      if (saved) selectImage(saved);
+    };
+  </script>
+
+</body>
+</html>

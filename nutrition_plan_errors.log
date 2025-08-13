@@ -1,0 +1,2 @@
+[14-Apr-2025 20:15:46 UTC] PHP Warning:  Undefined variable $db in /home/u397573888/domains/uneceg.com/public_html/gym/nutrition_plan.php on line 14
+[14-Apr-2025 20:15:46 UTC] Database connection failed in nutrition_plan.php

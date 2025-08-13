@@ -1,0 +1,68 @@
+2025-08-11 17:02:37 - Script started
+2025-08-11 17:02:37 - Attempting database connection
+2025-08-11 17:02:37 - Database connection established
+2025-08-11 17:02:37 - Checking for POST data
+2025-08-11 17:02:37 - Decoding JSON data
+2025-08-11 17:02:37 - Validating plan name: ddd
+2025-08-11 17:02:37 - Checking sections data
+2025-08-11 17:02:37 - Processing 1 video uploads
+2025-08-11 17:02:37 - Uploading video: contacttt.mp4
+2025-08-11 17:02:37 - Attempting Archive.org upload: contacttt.mp4
+2025-08-11 17:03:00 - Archive.org upload response - HTTP 200: 
+2025-08-11 17:03:00 - Successfully uploaded to: https://archive.org/download/fitvid_689a222dc56a9/contacttt.mp4
+2025-08-11 17:03:00 - Processing sections data
+2025-08-11 17:03:00 - Preparing to save to database
+2025-08-11 17:03:00 - EXCEPTION CAUGHT: MySQL server has gone away
+2025-08-11 17:03:00 - Closing database connection
+2025-08-11 17:03:19 - Script started
+2025-08-11 17:03:19 - Attempting database connection
+2025-08-11 17:03:19 - Database connection established
+2025-08-11 17:03:19 - Checking for POST data
+2025-08-11 17:03:19 - Decoding JSON data
+2025-08-11 17:03:19 - Validating plan name: ddd
+2025-08-11 17:03:19 - Checking sections data
+2025-08-11 17:03:19 - Processing 1 video uploads
+2025-08-11 17:03:19 - Uploading video: contacttt.mp4
+2025-08-11 17:03:19 - Attempting Archive.org upload: contacttt.mp4
+2025-08-11 17:03:39 - Archive.org upload response - HTTP 503: <?xml version='1.0' encoding='UTF-8'?>
+<Error><Code>SlowDown</Code><Message>Please reduce your reque
+2025-08-11 17:03:39 - Video upload failed: Archive.org upload failed (HTTP 503): 
+2025-08-11 17:03:39 - Processing sections data
+2025-08-11 17:03:39 - Preparing to save to database
+2025-08-11 17:03:39 - EXCEPTION CAUGHT: MySQL server has gone away
+2025-08-11 17:03:39 - Closing database connection
+=== 2025-08-11 17:15:07 ===
+2025-08-11 17:14:44.000 - === STARTING REQUEST PROCESSING ===
+2025-08-11 17:14:44.000 - Processing 1 video uploads
+2025-08-11 17:14:44.000 - Starting Archive.org upload: contacttt.mp4
+2025-08-11 17:15:07.000 - Uploaded contacttt.mp4 to https://archive.org/download/fitvid_689a25048801a/contacttt.mp4
+2025-08-11 17:15:07.000 - Establishing new MySQL connection
+2025-08-11 17:15:07.000 - Starting database transaction
+2025-08-11 17:15:07.000 - Preparing query: INSERT INTO ftraining (plan_name, plan, sections_json) VALUES (?, ?, ?)
+2025-08-11 17:15:07.000 - Preparing query: INSERT INTO ftraining_fixed (plan_name, plan, sections_json) VALUES (?, ?, ?)
+2025-08-11 17:15:07.000 - Transaction committed successfully
+
+=== 2025-08-11 17:18:19 ===
+2025-08-11 17:17:53.000 - === STARTING REQUEST PROCESSING ===
+2025-08-11 17:17:53.000 - Processing 1 video uploads
+2025-08-11 17:17:53.000 - Starting Archive.org upload: contacttt.mp4
+2025-08-11 17:18:19.000 - Uploaded contacttt.mp4 to https://archive.org/download/fitvid_689a25c19c517/contacttt.mp4
+2025-08-11 17:18:19.000 - Establishing new MySQL connection
+2025-08-11 17:18:19.000 - Starting database transaction
+2025-08-11 17:18:19.000 - Preparing query: INSERT INTO ftraining (plan_name, plan, sections_json) VALUES (?, ?, ?)
+2025-08-11 17:18:19.000 - Preparing query: INSERT INTO ftraining_fixed (plan_name, plan, sections_json) VALUES (?, ?, ?)
+2025-08-11 17:18:19.000 - Transaction committed successfully
+
+=== 2025-08-11 17:21:21 ===
+2025-08-11 17:20:41.000 - === STARTING REQUEST PROCESSING ===
+2025-08-11 17:20:41.000 - Processing 2 video uploads
+2025-08-11 17:20:41.000 - Starting Archive.org upload: lock user.mp4
+2025-08-11 17:21:00.000 - Uploaded lock user.mp4 to https://archive.org/download/fitvid_689a26691e763/lock_user.mp4
+2025-08-11 17:21:00.000 - Starting Archive.org upload: contacttt.mp4
+2025-08-11 17:21:21.000 - Uploaded contacttt.mp4 to https://archive.org/download/fitvid_689a267c67262/contacttt.mp4
+2025-08-11 17:21:21.000 - Establishing new MySQL connection
+2025-08-11 17:21:21.000 - Starting database transaction
+2025-08-11 17:21:21.000 - Preparing query: INSERT INTO ftraining (plan_name, plan, sections_json) VALUES (?, ?, ?)
+2025-08-11 17:21:21.000 - Preparing query: INSERT INTO ftraining_fixed (plan_name, plan, sections_json) VALUES (?, ?, ?)
+2025-08-11 17:21:21.000 - Transaction committed successfully
+

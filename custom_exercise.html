@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Custom Exercise</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .custom-form-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        .form-header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+        .form-header h2 {
+            font-weight: 700;
+        }
+        .custom-item-form {
+            border: 2px solid #3498db;
+            border-radius: 10px;
+            padding: 25px;
+            background-color: #f8fafc;
+        }
+        .form-label {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        .form-control, .form-select {
+            border-radius: 8px;
+            padding: 10px 15px;
+            border: 1px solid #ced4da;
+            transition: all 0.3s;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+        }
+        .btn-submit {
+            background-color: #3498db;
+            border: none;
+            padding: 12px 25px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        .btn-submit:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+        .video-preview {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 10px;
+            display: none;
+        }
+        .image-preview {
+            max-width: 200px;
+            max-height: 200px;
+            border-radius: 8px;
+            margin-top: 10px;
+            display: none;
+        }
+        .preview-container {
+            text-align: center;
+            margin: 15px 0;
+        }
+        .file-input-label {
+            display: block;
+            padding: 10px;
+            background-color: #e9ecef;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+        }
+        .file-input-label:hover {
+            background-color: #dee2e6;
+        }
+        .success-message {
+            display: none;
+            background-color: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="custom-form-container">
+            <div class="form-header">
+                <h2>Create Custom Exercise</h2>
+                <p class="text-muted">Add your own exercises to the database</p>
+            </div>
+
+            <div id="successMessage" class="success-message">
+                <i class="fas fa-check-circle me-2"></i>
+                Exercise saved successfully!
+            </div>
+
+            <form id="customExerciseForm" enctype="multipart/form-data">
+                <div class="custom-item-form">
+                    <div class="mb-4">
+                        <label class="form-label">Exercise Category</label>
+                        <select class="form-select" id="category" name="category" required>
+                            <option value="" selected disabled>Select category</option>
+                            <option value="chest">Chest</option>
+                            <option value="triceps">Triceps</option>
+                            <option value="back">Back</option>
+                            <option value="biceps">Biceps</option>
+                            <option value="shoulders">Shoulders</option>
+                            <option value="legs">Legs</option>
+                            <option value="abs">Abs</option>
+                            <option value="cardio">Cardio</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="form-label">Exercise Name</label>
+                        <input type="text" class="form-control" id="name" name="name" placeholder="Enter exercise name" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Exercise Image</label>
+                        <label for="image" class="file-input-label">
+                            <i class="fas fa-image me-2"></i>Choose Image File
+                            <input type="file" class="form-control d-none" id="image" name="image" accept="image/*,.gif">
+                        </label>
+                        <div class="preview-container">
+                            <img id="imagePreview" class="image-preview" alt="Image Preview">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="form-label">Exercise Video URL</label>
+                        <input type="text" class="form-control" id="video_url" name="video_url" placeholder="Enter video URL (optional)">
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="form-label">Or Upload Video File (max 50MB)</label>
+                        <label for="video" class="file-input-label">
+                            <i class="fas fa-video me-2"></i>Choose Video File
+                            <input type="file" class="form-control d-none" id="video" name="video" accept="video/*">
+                        </label>
+                        <div class="preview-container">
+                            <video id="videoPreview" class="video-preview" controls></video>
+                        </div>
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label">SETS</label>
+                            <input type="number" class="form-control" id="sets" name="sets" min="1" value="3" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">REPS</label>
+                            <input type="number" class="form-control" id="reps" name="reps" min="1" value="10" required>
+                        </div>
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label">RPE (1-10)</label>
+                            <input type="number" class="form-control" id="rpe" name="rpe" min="1" max="10" value="7" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">REST (minutes)</label>
+                            <input type="number" class="form-control" id="rest" name="rest" min="0" step="0.5" value="2" required>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="form-label">TECHNIQUE</label>
+                        <input type="text" class="form-control" id="technique" name="technique" placeholder="e.g., Drop set, Superset, etc.">
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-submit btn-lg">
+                            <i class="fas fa-save me-2"></i>Save Exercise
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Image preview
+        document.getElementById('image').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    const preview = document.getElementById('imagePreview');
+                    preview.src = event.target.result;
+                    preview.style.display = 'block';
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Video preview
+        document.getElementById('video').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                if (file.size > 50 * 1024 * 1024) {
+                    alert('Video file is too large. Maximum size is 50MB.');
+                    this.value = '';
+                    return;
+                }
+                const videoPreview = document.getElementById('videoPreview');
+                videoPreview.src = URL.createObjectURL(file);
+                videoPreview.style.display = 'block';
+            }
+        });
+
+        // Form submission
+        document.getElementById('customExerciseForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const submitBtn = document.querySelector('button[type="submit"]');
+            
+            // Disable button during submission
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Saving...';
+            
+            fetch('save_custom_exercise.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.status === 'success') {
+                    // Show success message
+                    document.getElementById('successMessage').style.display = 'block';
+                    
+                    // Reset form
+                    this.reset();
+                    document.getElementById('imagePreview').style.display = 'none';
+                    document.getElementById('videoPreview').style.display = 'none';
+                    
+                    // Scroll to success message
+                    document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Hide success message after 5 seconds
+                    setTimeout(() => {
+                        document.getElementById('successMessage').style.display = 'none';
+                    }, 5000);
+                } else {
+                    alert('Error: ' + data.message);
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('An error occurred while saving the exercise.');
+            })
+            .finally(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fas fa-save me-2"></i>Save Exercise';
+            });
+        });
+    </script>
+</body>
+</html>
